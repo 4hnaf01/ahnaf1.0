@@ -1321,3 +1321,23 @@ html.modal-open { overflow: hidden; }   /* stops the page scrolling behind the p
 
 .footer-actions{display:flex;justify-content:center;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:.7rem}
 .footer-actions .about-website-trigger{margin-top:0}
+/* Fix profile photo shape */
+.avatar {
+  overflow: hidden;
+}
+
+.avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 26%;
+  overflow: hidden;
+  position: relative;
+}
+
+.avatar-inner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
